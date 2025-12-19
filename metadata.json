@@ -1,0 +1,7 @@
+{
+  "name": "LBank Leverage Calculator",
+  "description": "A specialized crypto trading calculator optimized for LBank fees to determine exact leverage for 100% profit or loss scenarios based on Risk:Reward ratios.",
+  "requestFramePermissions": [
+    "clipboard-read"
+  ]
+}
